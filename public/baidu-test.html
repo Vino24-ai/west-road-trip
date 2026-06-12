@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>百度地图最小测试页</title>
+    <style>
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      #status {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        z-index: 9999;
+        background: white;
+        color: #111827;
+        padding: 12px 16px;
+        border-radius: 10px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+        font-size: 16px;
+        font-weight: bold;
+      }
+
+      #map {
+        width: 100%;
+        height: 100%;
+        background: #dbe4ef;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="status">页面已打开，正在等待百度地图脚本……</div>
+    <div id="map"></div>
+
+    <script>
+      function setStatus(text) {
+        document.getElementById("status").innerText = text;
+      }
+
+      function initBaiduMap() {
+        try {
+          setStatus("百度地图脚本已加载，正在初始化地图……");
+
+          if (!window.BMap) {
+            setStatus("错误：window.BMap 不存在");
+            return;
+          }
+
+          var map = new BMap.Map("map");
+          var point = new BMap.Point(104.0668, 30.5728);
+
+          map.centerAndZoom(point, 6);
+          map.enableScrollWheelZoom(true);
+
+          map.addControl(new BMap.NavigationControl());
+          map.addControl(new BMap.ScaleControl());
+
+          var marker = new BMap.Marker(point);
+          map.addOverlay(marker);
+
+          setStatus("百度地图底图已显示，正在搜索路线……");
+
+          var driving = new BMap.DrivingRoute(map, {
+            renderOptions: {
+              map: map,
+              autoViewport: true,
+            },
+            onSearchComplete: function () {
+              setStatus("路线搜索完成：康定 → 成都");
+            },
+          });
+
+          driving.search("康定", "成都");
+        } catch (error) {
+          setStatus("JS 错误：" + error.message);
+          console.error(error);
+        }
+      }
+
+      var script = document.createElement("script");
+      script.src =
+        "https://api.map.baidu.com/api?v=3.0&ak=ZIvYyKpXz7V6e2XnRn6DMjsQo6iTQmgm&callback=initBaiduMap";
+      script.onerror = function () {
+        setStatus("百度地图脚本加载失败：AK、白名单或网络问题");
+      };
+      document.body.appendChild(script);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,762 @@
+{
+  "version": 11,
+  "backupType": "west-road-trip-share-backup",
+  "exportedAt": "2026-06-12T07:01:24.265Z",
+  "privacyNote": "分享版备份已隐藏住宿字段、照片文件名/文件夹、GPX 坐标点、补给备注、照片总备注、轨迹备注和费用明细。",
+  "routeDays": [
+    {
+      "day": 1,
+      "title": "西安 → 兰州",
+      "start": "西安",
+      "end": "兰州",
+      "overnight": "",
+      "roads": [
+        "高速",
+        "G30方向"
+      ],
+      "nature": "纯赶路",
+      "highlights": [],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 2,
+      "title": "兰州 → 瓜州",
+      "start": "兰州",
+      "end": "瓜州",
+      "overnight": "",
+      "roads": [
+        "G30连霍高速"
+      ],
+      "nature": "纯赶路",
+      "highlights": [],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 3,
+      "title": "瓜州 → 星星峡 → 哈密 → 吐鲁番",
+      "start": "瓜州",
+      "end": "吐鲁番",
+      "overnight": "",
+      "roads": [
+        "G30"
+      ],
+      "nature": "赶路为主",
+      "highlights": [
+        "星星峡",
+        "哈密"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 4,
+      "title": "吐鲁番 → 库尔勒 → 库车 → 阿克苏",
+      "start": "吐鲁番",
+      "end": "阿克苏",
+      "overnight": "",
+      "roads": [
+        "G3012吐和高速"
+      ],
+      "nature": "强度赶路日",
+      "highlights": [
+        "库尔勒",
+        "库车"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": true
+    },
+    {
+      "day": 5,
+      "title": "阿克苏 → 喀什",
+      "start": "阿克苏",
+      "end": "喀什",
+      "overnight": "",
+      "roads": [
+        "G3012",
+        "南疆主干线"
+      ],
+      "nature": "赶路为主",
+      "highlights": [
+        "喀什古城",
+        "夜市"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 6,
+      "title": "喀什 → 乌恰 → 中国西极 → 喀什",
+      "start": "喀什",
+      "end": "喀什",
+      "overnight": "",
+      "roads": [
+        "乌恰方向道路"
+      ],
+      "nature": "南疆景观段",
+      "highlights": [
+        "中国西极",
+        "西极塔",
+        "斯姆哈纳村"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 7,
+      "title": "喀什 → 白沙湖 → 喀拉库勒湖 → 慕士塔格峰 → 塔县",
+      "start": "喀什",
+      "end": "塔县",
+      "overnight": "",
+      "roads": [
+        "G314喀喇昆仑公路"
+      ],
+      "nature": "景观日",
+      "highlights": [
+        "白沙湖",
+        "喀拉库勒湖",
+        "慕士塔格峰",
+        "石头城",
+        "金草滩"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 8,
+      "title": "塔县 → 盘龙古道 → 班迪尔湖 → 塔莎古道 → 莎车 → 叶城",
+      "start": "塔县",
+      "end": "叶城",
+      "overnight": "",
+      "roads": [
+        "盘龙古道",
+        "塔莎古道",
+        "县道",
+        "G315"
+      ],
+      "nature": "强度景观日",
+      "highlights": [
+        "盘龙古道",
+        "班迪尔湖",
+        "塔莎古道",
+        "莎车"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": true
+    },
+    {
+      "day": 9,
+      "title": "叶城 → 三十里营房",
+      "start": "叶城",
+      "end": "三十里营房",
+      "overnight": "",
+      "roads": [
+        "G219新藏线"
+      ],
+      "nature": "新藏线进藏",
+      "highlights": [
+        "叶城零公里",
+        "库地达坂",
+        "麻扎达坂",
+        "高海拔达坂群"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 10,
+      "title": "三十里营房 → 康西瓦 → 大红柳滩",
+      "start": "三十里营房",
+      "end": "大红柳滩",
+      "overnight": "",
+      "roads": [
+        "G219"
+      ],
+      "nature": "新藏线高原段",
+      "highlights": [
+        "康西瓦烈士陵园",
+        "新藏线荒原"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 11,
+      "title": "大红柳滩 → 界山达坂 → 日土 → 班公湖 → 狮泉河",
+      "start": "大红柳滩",
+      "end": "狮泉河",
+      "overnight": "",
+      "roads": [
+        "G219"
+      ],
+      "nature": "新藏线高原段",
+      "highlights": [
+        "界山达坂",
+        "日土",
+        "班公湖",
+        "狮泉河"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 12,
+      "title": "狮泉河 → 札达土林 → 古格王朝 → 札达",
+      "start": "狮泉河",
+      "end": "札达",
+      "overnight": "",
+      "roads": [
+        "阿里支线",
+        "G219衔接"
+      ],
+      "nature": "阿里支线",
+      "highlights": [
+        "札达土林",
+        "古格王朝遗址",
+        "托林寺"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 13,
+      "title": "札达 → 塔尔钦",
+      "start": "札达",
+      "end": "塔尔钦",
+      "overnight": "",
+      "roads": [
+        "G219",
+        "阿里南线"
+      ],
+      "nature": "阿里南线",
+      "highlights": [
+        "札达土林晨景",
+        "冈仁波齐远观",
+        "拉昂措远观"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 14,
+      "title": "塔尔钦 → 冈仁波齐 → 玛旁雍措 → 拉昂措 → 塔尔钦",
+      "start": "塔尔钦",
+      "end": "塔尔钦",
+      "overnight": "",
+      "roads": [
+        "G219",
+        "湖边支线",
+        "景区支线"
+      ],
+      "nature": "神山圣湖游玩日",
+      "highlights": [
+        "冈仁波齐",
+        "玛旁雍措",
+        "拉昂措",
+        "纳木那尼峰远观"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 15,
+      "title": "塔尔钦 → 仲巴 → 萨嘎",
+      "start": "塔尔钦",
+      "end": "萨嘎",
+      "overnight": "",
+      "roads": [
+        "G219"
+      ],
+      "nature": "阿里南线",
+      "highlights": [
+        "公珠措",
+        "高原湖泊",
+        "仲巴",
+        "阿里南线荒原"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 16,
+      "title": "萨嘎 → 佩枯措 → 希夏邦马峰远观 → 定日/珠峰方向",
+      "start": "萨嘎",
+      "end": "定日/珠峰镇附近",
+      "overnight": "",
+      "roads": [
+        "G219",
+        "G318衔接段"
+      ],
+      "nature": "珠峰方向",
+      "highlights": [
+        "佩枯措",
+        "希夏邦马峰",
+        "加乌拉山口",
+        "珠峰方向"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 17,
+      "title": "定日 → 日喀则 → 江孜 → 卡若拉冰川 → 羊湖 → 拉萨",
+      "start": "定日",
+      "end": "拉萨",
+      "overnight": "",
+      "roads": [
+        "G318",
+        "江孜/羊湖景观路"
+      ],
+      "nature": "强度景观日",
+      "highlights": [
+        "日喀则",
+        "江孜",
+        "卡若拉冰川",
+        "满拉水库",
+        "羊卓雍措",
+        "岗巴拉山口"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": true
+    },
+    {
+      "day": 18,
+      "title": "拉萨市区",
+      "start": "拉萨",
+      "end": "拉萨",
+      "overnight": "",
+      "roads": [
+        "市区道路"
+      ],
+      "nature": "城市游玩日",
+      "highlights": [
+        "布达拉宫",
+        "药王山",
+        "大昭寺",
+        "八廓街",
+        "色拉寺/哲蚌寺"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 19,
+      "title": "拉萨 → 墨竹工卡 → 嘉黎",
+      "start": "拉萨",
+      "end": "嘉黎",
+      "overnight": "",
+      "roads": [
+        "G349"
+      ],
+      "nature": "藏东中线",
+      "highlights": [
+        "拉萨河谷",
+        "墨竹工卡",
+        "藏东中线"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 20,
+      "title": "嘉黎 → 独俊大峡谷/尼屋乡 → 三色湖 → 边坝",
+      "start": "嘉黎",
+      "end": "边坝",
+      "overnight": "",
+      "roads": [
+        "G349",
+        "县道景观路"
+      ],
+      "nature": "藏东景观路",
+      "highlights": [
+        "独俊大峡谷",
+        "尼屋乡",
+        "三色湖",
+        "边坝"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 21,
+      "title": "边坝 → 羊秀乡 → 萨普神山",
+      "start": "边坝",
+      "end": "萨普神山",
+      "overnight": "",
+      "roads": [
+        "边坝—羊秀方向县道",
+        "景区道路"
+      ],
+      "nature": "萨普神山支线",
+      "highlights": [
+        "羊秀乡",
+        "萨普外湖",
+        "萨普雪山"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 22,
+      "title": "萨普/羊秀 → 边坝 → 洛隆",
+      "start": "萨普/羊秀",
+      "end": "洛隆",
+      "overnight": "",
+      "roads": [
+        "G349",
+        "县道"
+      ],
+      "nature": "藏东中线回接",
+      "highlights": [
+        "高山峡谷",
+        "边坝回接",
+        "洛隆藏东风光"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 23,
+      "title": "洛隆 → 八宿",
+      "start": "洛隆",
+      "end": "八宿",
+      "overnight": "",
+      "roads": [
+        "G349",
+        "G318方向"
+      ],
+      "nature": "藏东接入川藏南线",
+      "highlights": [
+        "洛隆",
+        "藏东峡谷",
+        "接入川藏南线"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 24,
+      "title": "八宿 → 左贡 → 芒康",
+      "start": "八宿",
+      "end": "芒康",
+      "overnight": "",
+      "roads": [
+        "G318"
+      ],
+      "nature": "川藏南线",
+      "highlights": [
+        "邦达方向",
+        "怒江72拐",
+        "业拉山口",
+        "东达山",
+        "芒康"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 25,
+      "title": "芒康 → 巴塘 → 理塘",
+      "start": "芒康",
+      "end": "理塘",
+      "overnight": "",
+      "roads": [
+        "G318"
+      ],
+      "nature": "川藏南线",
+      "highlights": [
+        "金沙江川藏交界",
+        "巴塘",
+        "海子山姊妹湖",
+        "毛垭大草原"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 26,
+      "title": "理塘 → 兔儿山 → 海子山 → 稻城 → 香格里拉镇",
+      "start": "理塘",
+      "end": "香格里拉镇",
+      "overnight": "",
+      "roads": [
+        "S216",
+        "稻城亚丁方向"
+      ],
+      "nature": "川西景观路",
+      "highlights": [
+        "兔儿山",
+        "海子山",
+        "稻城白塔",
+        "香格里拉镇"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 27,
+      "title": "稻城亚丁长线",
+      "start": "香格里拉镇",
+      "end": "香格里拉镇",
+      "overnight": "",
+      "roads": [
+        "景区观光车",
+        "徒步"
+      ],
+      "nature": "景区徒步日",
+      "highlights": [
+        "冲古寺",
+        "洛绒牛场",
+        "央迈勇",
+        "牛奶海",
+        "五色海"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": false,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 28,
+      "title": "香格里拉镇 → 理塘 → 雅江 → 新都桥",
+      "start": "香格里拉镇",
+      "end": "新都桥",
+      "overnight": "",
+      "roads": [
+        "S216",
+        "G318"
+      ],
+      "nature": "川西景观路",
+      "highlights": [
+        "海子山补看",
+        "理塘",
+        "天路十八弯",
+        "雅江",
+        "新都桥光影"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 29,
+      "title": "新都桥 → 塔公草原/墨石公园 → S434/康定机场路 → 红海子 → 康定",
+      "start": "新都桥",
+      "end": "康定",
+      "overnight": "",
+      "roads": [
+        "S434",
+        "塔公方向景观线",
+        "G318备选"
+      ],
+      "nature": "川西小路景观日",
+      "highlights": [
+        "塔公草原",
+        "雅拉雪山远观",
+        "墨石公园",
+        "红海子",
+        "康定"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false
+    },
+    {
+      "day": 30,
+      "title": "康定 →  成都",
+      "start": "康定",
+      "end": "成都",
+      "overnight": "",
+      "roads": [
+        "G318",
+        "雅康高速",
+        "成雅高速"
+      ],
+      "nature": "返程还车日",
+      "highlights": [
+        "泸定桥",
+        "雅安",
+        "成都"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": true,
+      "isReturnDay": false,
+      "isHighIntensity": false,
+      "distanceText": "263.3 公里",
+      "durationText": "3 小时 35 分钟"
+    },
+    {
+      "day": 31,
+      "title": "成都 → 杭州",
+      "start": "成都",
+      "end": "杭州",
+      "overnight": "",
+      "roads": [
+        "飞机"
+      ],
+      "nature": "返程日",
+      "highlights": [
+        "早班机飞杭州"
+      ],
+      "waypoints": [],
+      "note": "",
+      "isDriveDay": false,
+      "isReturnDay": true,
+      "isHighIntensity": false
+    }
+  ],
+  "placeCoords": {
+    "西安": {
+      "name": "西安",
+      "lng": 108.9398,
+      "lat": 34.3416,
+      "anchorType": "市政府",
+      "address": "西安市",
+      "note": "默认锚点，可在前端覆盖。"
+    },
+    "兰州": {
+      "name": "兰州",
+      "lng": 103.8343,
+      "lat": 36.0611,
+      "anchorType": "市政府",
+      "address": "兰州市",
+      "note": "默认锚点，可在前端覆盖。"
+    },
+    "康定": {
+      "name": "康定",
+      "lng": 101.9638,
+      "lat": 30.0507,
+      "anchorType": "市政府",
+      "address": "康定市",
+      "note": "默认锚点，可在前端覆盖。"
+    },
+    "泸定": {
+      "name": "泸定",
+      "lng": 102.2348,
+      "lat": 29.9141,
+      "anchorType": "县政府",
+      "address": "泸定县",
+      "note": "默认锚点，可在前端覆盖。"
+    },
+    "雅安": {
+      "name": "雅安",
+      "lng": 103.0133,
+      "lat": 29.9805,
+      "anchorType": "市政府",
+      "address": "雅安市",
+      "note": "默认锚点，可在前端覆盖。"
+    },
+    "成都": {
+      "name": "成都",
+      "lng": 104.0668,
+      "lat": 30.5728,
+      "anchorType": "市政府",
+      "address": "成都市",
+      "note": "如果后续有还车门店，建议新增“成都还车点”。"
+    },
+    "红海子": {
+      "name": "红海子",
+      "lng": 101.78318634448657,
+      "lat": 30.187986349788176,
+      "anchorType": "百度搜索",
+      "address": "四川省 甘孜藏族自治州 四川省甘孜藏族自治州康定市雅拉乡",
+      "note": "由百度搜索结果“红海子”保存。"
+    }
+  },
+  "dayRecords": {},
+  "dayPhotos": {},
+  "gpxTracks": {},
+  "moduleOrder": [
+    "map",
+    "expense",
+    "actual-record",
+    "photo",
+    "gpx",
+    "place"
+  ]
+}
