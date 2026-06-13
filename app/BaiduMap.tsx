@@ -298,7 +298,7 @@ function loadBaiduMap(ak: string) {
     script.id = SCRIPT_ID;
     script.async = true;
     script.defer = true;
-    script.src = `https://api.map.baidu.com/api?v=3.0&ak=${encodeURIComponent(
+    script.src = `https://api.map.baidu.com/api?v=2.0&ak=${encodeURIComponent(
       ak
     )}&callback=${CALLBACK_NAME}`;
 
